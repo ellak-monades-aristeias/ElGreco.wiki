@@ -2,7 +2,7 @@ Welcome to the ElGreco wiki!
 
 # Χειρόγραφο ταμπλώ παιχνιδιού
 
-![Χειρόγραφο ταμπλώ παιχνιδιού](http://postimg.org/image/sg4g10dvh/)
+![Χειρόγραφο ταμπλώ παιχνιδιού](http://s6.postimg.org/9nskxfhhd/theotokopolis_canvas_copy.jpg)
 
 # Κανόνες του παιχνιδιού
 Οι κανόνες του παιχνιδιού είναι οι εξής:
