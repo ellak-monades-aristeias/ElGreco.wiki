@@ -84,6 +84,8 @@ Controller: Διαχείριση είναι το σύστημα που αναλ�
 
 # UML Διάγραμμα και Ιεραρχία Κλάσεων
 
+![UML diagram](http://i58.tinypic.com/2nq5ulf.png)
+
 # Συγκεντρωτικός πίνακας έργων
 
 [Σύνδεσμος για πίνακες έργων του El Greco](https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11394&parId=7E7B8EDB9103CE9E!320&app=Word&wacqt=undefined)
