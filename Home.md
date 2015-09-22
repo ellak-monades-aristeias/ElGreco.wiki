@@ -44,3 +44,6 @@ Welcome to the ElGreco wiki!
 # Συγκεντρωτικός πίνακας έργων
 
 [Σύνδεσμος για πίνακες έργων του El Greco](https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11394&parId=7E7B8EDB9103CE9E!320&app=Word&wacqt=undefined)
+
+# Βάση δεδομένων
+[Σύνδεσμος για ΒΔ των ερωταπαντήσεων] ()
