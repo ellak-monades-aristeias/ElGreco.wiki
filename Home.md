@@ -46,6 +46,6 @@ Welcome to the ElGreco wiki!
 [Σύνδεσμος για πίνακες έργων του El Greco](https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11394&parId=7E7B8EDB9103CE9E!320&app=Word&wacqt=undefined)
 
 # Βάση δεδομένων
-[Σύνδεσμος για ΒΔ των ερωταπαντήσεων] ()
+[Σύνδεσμος για ΒΔ των ερωταπαντήσεων] (https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11576&parId=7E7B8EDB9103CE9E!320&app=WordPdf&wacqt=undefined)
 
-[Σύνδεσμος για ΒΔ των κανόνων του παιχνιδιού] ()
+[Σύνδεσμος για ΒΔ των κανόνων του παιχνιδιού] (https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11575&parId=7E7B8EDB9103CE9E!320&app=WordPdf&wacqt=undefined)
