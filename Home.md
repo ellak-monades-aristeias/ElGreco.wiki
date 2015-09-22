@@ -41,6 +41,12 @@ Welcome to the ElGreco wiki!
 
 ![Θέση ταμπλώ - Αντίτιμο εισιτηρίου](http://s22.postimg.org/4e1mfesvl/table.png)  
 
+# Μεθοδολογία Προγραμματισμού
+
+# Αρχιτεκτονή συστήματος τριών (3) επιπέδων
+
+# UML Διάγραμμα και Ιεραρχία Κλάσεων
+
 # Συγκεντρωτικός πίνακας έργων
 
 [Σύνδεσμος για πίνακες έργων του El Greco](https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11394&parId=7E7B8EDB9103CE9E!320&app=Word&wacqt=undefined)
