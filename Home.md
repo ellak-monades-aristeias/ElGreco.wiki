@@ -96,3 +96,7 @@ To UML διάγραμμα κλάσεων (όπου περιγράφονται ο
 [Σύνδεσμος για ΒΔ των ερωταπαντήσεων] (https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11576&parId=7E7B8EDB9103CE9E!320&app=WordPdf&wacqt=undefined)
 
 [Σύνδεσμος για ΒΔ των κανόνων του παιχνιδιού] (https://onedrive.live.com/view.aspx?cid=7e7b8edb9103ce9e&page=view&resid=7E7B8EDB9103CE9E!11575&parId=7E7B8EDB9103CE9E!320&app=WordPdf&wacqt=undefined)
+
+# Ταυτότητα έργου
+
+[screencast demo video] (https://onedrive.live.com/?id=7E7B8EDB9103CE9E%2111581&cid=7E7B8EDB9103CE9E&group=0&parId=root&o=OneUp)
