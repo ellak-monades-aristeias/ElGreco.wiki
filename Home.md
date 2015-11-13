@@ -115,3 +115,19 @@ To UML διάγραμμα κλάσεων (όπου περιγράφονται ο
 - Ελάχιστες απαιτήσεις για την παραγωγική χρήση του έργου: JDK, JRE ή μόνο JRE αν γίνει πακετοποίηση του έργου
 
 - Το url του αποθετηρίου του έργου στο github: (https://github.com/ellak-monades-aristeias/ElGreco)
+
+
+# Task Identity
+
+The 2014 year has been announced Dominikos Thetokopoulos (also know as El Greco) year by UNESCO. In this context, relative activities took place in many schools of secondary education (high schools etc).
+An interesting approach, for the presentation and learning at the same time of the artwork of El Greco, was the implementation of an educational game, within which the students involved at, by a bonus-malus procedure will be able to play and take a tour of the work made by the famous artist.
+The usage of digital games is much acceptable from the majority of parents, and they believe that digital games provide educational abilities even though they stay skeptical as far as it concerns the enhancement of critical efficiency. Concerning the educational games though, research studies have shown that the usage of educational games create motives to the students for learning and improvement of their efficiency.
+Last years, the usage of Serious Games for the learning of History and Culture is widespread. Serious Games is a group of digital games that aim to learning in an entertaining way. Research studies have resulted that cooperation among teachers, students and game developers is important factor for the implementation of games of good quality.
+The purpose of the current project was the design and development of an integrated application that would apply the fore mentioned idea.
+More specifically:
+The graphical environment of the tableau of the game, for the interaction with the users-players, was designed in cooperation with the teachers and students that participated in the project.
+The rules of the game were specified from the teachers and students that participated in the project, as well.
+The back-end of the application allows us to make easy changes of the rules and especially of the queries that the students should respond to.
+The experimental (pilot) usage of the application was made by the students that participated in the project and by students from other schools.
+
+The implementation of the application was made using the fundamentals of the Model-View-Controller architecture. Moreover, the Graphical User Interface was made by the usage of the Java Core language, and the rest functionalities make usage of SOAP web services and JPA (Java Persistence API) as well.
